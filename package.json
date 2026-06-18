@@ -1,0 +1,9 @@
+{
+  "name": "bharat-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bharat AI — cyberpunk chatbot powered by Groq and OpenRouter",
+  "engines": {
+    "node": "20.x"
+  }
+}
